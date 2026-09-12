@@ -1,0 +1,15 @@
+# macOS metadata is local machine state.
+.DS_Store
+
+# Local upstream reference used only to study LearnOpenGL's course structure.
+# It is not LearnSkia source and must not enter builds, reviews, or commits.
+LearnOpenGL-master/
+
+# Downloaded by scripts/bootstrap_macos.sh. The pinned revision is recorded in
+# config/skia-version.env; upstream source and build products are not vendored.
+third_party/skia/
+
+# LearnSkia build and generated lesson output.
+build/
+__pycache__/
+.cache/

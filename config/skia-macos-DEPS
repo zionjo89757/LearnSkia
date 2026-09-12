@@ -1,0 +1,9 @@
+# Minimal subset of Skia's DEPS at the revision recorded in skia-version.env.
+# It is consumed by tools/git-sync-deps from a temporary copy in the Skia root.
+# Add a dependency only when a lesson enables the corresponding Skia feature.
+use_relative_paths = True
+
+deps = {
+  "third_party/externals/libpng": "https://skia.googlesource.com/third_party/libpng.git@d5515b5b8be3901aac04e5bd8bd5c89f287bcd33",
+  "third_party/externals/zlib": "https://chromium.googlesource.com/chromium/src/third_party/zlib@646b7f569718921d7d4b5b8e22572ff6c76f2596",
+}
